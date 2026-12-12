@@ -46,10 +46,10 @@ A flanged coupling is a rigid mechanical coupling used to connect two shafts tog
 - Marine drives.
 - Electric motors.
 - Power transmission systems.
-- 
-- ![Uploading image.png…]()
-
-
+  
 **8. Result:**
 
 Thus, the construction and working of a flanged coupling were studied successfully, and its main parts and applications were identified.
+
+![Uploading image.png…]()
+
